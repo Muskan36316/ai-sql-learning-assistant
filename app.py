@@ -156,7 +156,17 @@ section[data-testid="stSidebar"] li {
     opacity: 1 !important;
     font-weight: 500 !important;
 }
+/* Alert / Warning Message Styling */
+div[data-testid="stAlert"] {
+    background-color: #202944 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #8B5CF6 !important;
+    border-radius: 12px !important;
+}
 
+div[data-testid="stAlert"] p {
+    color: #FFFFFF !important;
+}
     </style>
     """,
     unsafe_allow_html=True,
