@@ -157,14 +157,17 @@ section[data-testid="stSidebar"] li {
     font-weight: 500 !important;
 }
 /* Alert / Warning Message Styling */
-div[data-testid="stAlert"] {
+div[data-testid="stAlert"],
+div[data-testid="stAlert"] > div {
     background-color: #202944 !important;
     color: #FFFFFF !important;
     border: 1px solid #8B5CF6 !important;
     border-radius: 12px !important;
 }
 
-div[data-testid="stAlert"] p {
+div[data-testid="stAlert"] p,
+div[data-testid="stAlert"] span,
+div[data-testid="stAlert"] [data-testid="stMarkdownContainer"] {
     color: #FFFFFF !important;
 }
     </style>
